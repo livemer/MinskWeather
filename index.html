@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    *{
+      font-family: Arial;
+      p{margin: 0}
+      h3{margin: 0}
+      h4{margin: 0}
+    }
+    .wrapper{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .box{
+      width: 400px;
+      border-radius: 10px;
+    }
+    .header{
+      display: flex;
+      flex-direction: column;
+      color: white;
+      background: rgb(56, 151, 196);
+      border-radius: 10px 10px 0 0;
+      padding: 15px 15px;
+      gap: 15px;
+    }
+    .city__info{
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      gap: 5px;
+    }
+    .main__info{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+    }
+    .speed__info{
+      display: flex;
+      justify-content: space-between;
+    }
+    .main{
+      border: solid 2px rgb(56, 151, 196);
+      border-radius: 0 0 10px 10px;
+    }
+    .day__info{
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      padding: 15px;
+      border-top: solid 2px rgb(56, 151, 196);
+    }
+    .day__date{
+      justify-self: start;
+    }
+    .day__icon{
+      justify-self: center;
+    }
+    .day__temp{
+      justify-self: end;
+    }
+  </style>
+  <title>Weather</title>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="box">
+      <div class="header">
+        <div class="city__info">
+          <h3 class="city" >Город</h3>
+          <p class="time" >00:00</p>
+        </div>
+        <div class="main__info">
+          <img class="weather__icon" src="" alt="">
+          <h4 class="weater" >Погода</h4>
+          <h3 class="temp" >Температура</h3>
+        </div>
+        <div class="speed__info">
+          <p>Скорость ветра</p>
+          <p class="speed" >0.0 м/с</p>
+        </div>
+      </div>
+      <div class="main">
+        
+      </div>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
